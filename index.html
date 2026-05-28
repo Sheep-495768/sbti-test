@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SBTI趣味人格测试</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; }
+        .page { display: none; }
+        .active { display: block; }
+        button { padding: 10px 20px; margin: 10px; cursor: pointer; background: #0969da; color: white; border: none; border-radius: 6px; }
+    </style>
+</head>
+<body>
+    <!-- 首页 -->
+    <div id="page1" class="page active">
+        <h1>✨ SBTI趣味人格测试 ✨</h1>
+        <p>通过5道题，测出你的隐藏人格！</p >
+        <button onclick="startTest()">开始测试</button>
+    </div>
+
+    <!-- 答题页 -->
+    <div id="page2" class="page">
+        <div id="question"></div>
+        <button onclick="prevQuestion()">上一题</button>
+        <button onclick="nextQuestion()">下一题</button>
+    </div>
+
+    <!-- 结果页 -->
+    <div id="page3" class="page">
+        <h2>你的人格是：</h2>
+        <p id="result"></p >
+        <button onclick="restartTest()">重新测试</button>
+    </div>
+
+    <script>
